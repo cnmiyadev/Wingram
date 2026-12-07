@@ -11,7 +11,6 @@
 
   <ItemGroup>
     <Folder Include="Assets\ui\" />
-    <Folder Include="Assets\ico\" />
     <Folder Include="Models\" />
     <AvaloniaResource Include="Assets\**" />
   </ItemGroup>
